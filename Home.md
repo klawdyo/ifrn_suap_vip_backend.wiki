@@ -32,7 +32,7 @@ POST https://suap.ifrn.edu.br/json/edu/cursocampus/
 | diretoria__in              | ID da diretoria  |
 | modalidade_id__in          | ID da modalidade |
 
-### Retorno
+### Resultado
 
 ```js
 {
@@ -199,7 +199,21 @@ control: {"data": "eJx1VFtvG0UYLU2c2PHajdsSImgRUqXSUMmPfS83KYlkIELiqRqNd8eerccz2
 ### Resultado
 
 ```js
-
+{
+    "total": 2,
+    "items": [
+        {
+            "id": 313527,
+            "html": "<div class=\"person\">             <div class=\"photo-circle\">                 <img src=\"/media/alunos/75x100/313527.02GajlhP5QMa.png\" alt=\"Foto de [NOME COMPLETO DO ALUNO] (20221053060000)\" />             </div>             <dl><dt class=\"sr-only\">Nome</dt><dd><strong>[NOME COMPLETO DO ALUNO] (20221053060000)</strong></dd><dt class=\"sr-only\">Curso</dt><dd>05306 - Técnico de Nível Médio em Agroecologia, na Forma Integrado (2012) - Campus Ipanguaçu (CAMPUS IPANGUAÇU)</dd><dt class=\"sr-only\">Caracterização</dt><dd class=\"true\">Realizou caracterização</dd><dt class=\"sr-only\">Inscrição</dt><dd class=\"false\">Não inscrito em programa</dd></dl>         </div>",
+            "text": "[NOME COMPLETO DO ALUNO] (20221053060000)"
+        },
+        {
+            "id": 313504,
+            "html": "<div class=\"person\">             <div class=\"photo-circle\">                 <img src=\"/media/alunos/75x100/313504.Dvij2k5poXE7.jpg\" alt=\"Foto de [NOME COMPLETO DO ALUNO] (20221053060000)\" />             </div>             <dl><dt class=\"sr-only\">Nome</dt><dd><strong>[NOME COMPLETO DO ALUNO] (20221053060000)</strong></dd><dt class=\"sr-only\">Curso</dt><dd>05401 - Técnico de Nível Médio em Informática, na Forma Integrado (2012) - Campus Ipanguaçu (CAMPUS IPANGUAÇU)</dd><dt class=\"sr-only\">Caracterização</dt><dd class=\"true\">Realizou caracterização</dd><dt class=\"sr-only\">Inscrição</dt><dd class=\"false\">Não inscrito em programa</dd></dl>         </div>",
+            "text": "[NOME COMPLETO DO ALUNO] (20221053060000)"
+        }
+    ]
+}
 ```
 
 # Dados
