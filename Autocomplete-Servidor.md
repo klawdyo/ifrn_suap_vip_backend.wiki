@@ -13,6 +13,14 @@ control: {"data": "eJx1VFlvGzcQTuPI1rFaW3EQu0XSAy1QG0iE/oUeCZAYUNM0QJ8CgtqlREYUu
 search_fields: nome,matricula,cpf,username
 ```
 
+### search_fields
+
+- nome
+- matricula
+- cpf
+- username
+- pessoa_fisica__search_fields_optimized
+
 ## Resultado
 
 
