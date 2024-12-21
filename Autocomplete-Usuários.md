@@ -5,6 +5,7 @@ Usuários são todos os que usam o SUAP, como servidores, alunos, estagiários e
 `POST https://suap.ifrn.edu.br/json/comum/user/`
 
 _Usado em https://suap.ifrn.edu.br/centralservicos/listar_chamados_suporte/_
+
 _Usado em https://suap.ifrn.edu.br/admin/edu/solicitacaousuario/?tab=tab_pendentes_
 
 ## Body
