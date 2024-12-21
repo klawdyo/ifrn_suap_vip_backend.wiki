@@ -13,7 +13,11 @@ Vínculos são todas as pessoas que possuem vínculo com o SUAP, como usuários 
 
 q: jose claudio medeiros de lima
 control: {"data": "eJx1j79KBDEQhxVd9PSQAxvxCbTZdxCsF2y0kpBN5u6i2YmXP+gVB9opBCwc39fZ7OlWppnM5PclX173vze7O2Xlc/0gceFq3dad02BDHVa2XiXwa8rVTalfdPlGG7rIVYlQnirXpW4LUD64NaiSdRzMJ9IaGYSHuXIJI2N5Mow6+dR3R0OnHJPveQYvETxKK8oYQgGibC38AtMUQP8df7LV8xI80D/q28PJXV8bno/6h2pprPaAdM8B5RBBRecp71011/wNhIWMoOkjtflYIrooo3FYnCoW9bLfnYq5sSzNUh7smDgTIyICWL5bKKmWQE2eDYgwQYRo1OO6f6P+AdZ5nkM=:qZAKh3w2rA36ia38Vts8KSfhwe4378TlGI3hmSHt_qc"}
+search_fields: search
 ```
+
+### Search fields
+- search
 
 
 ## Resultado
