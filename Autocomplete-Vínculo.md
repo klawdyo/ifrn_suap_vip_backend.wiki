@@ -4,7 +4,8 @@ Vínculos são todas as pessoas que possuem vínculo com o SUAP, como usuários 
 
 `POST https://suap.ifrn.edu.br/json/comum/vinculo/`
 
-_Usado em https://suap.ifrn.edu.br/processo_eletronico/processo/386496/ ao clicar em adicionar interessados_
+- _Usado em https://suap.ifrn.edu.br/processo_eletronico/processo/386496/ ao clicar em adicionar interessados_
+- _Usado em https://suap.ifrn.edu.br/admin/frota/viagemagendamento/add/_
 
 ## Body
 
