@@ -4,9 +4,11 @@ Usuários são todos os que usam o SUAP, como servidores, alunos, estagiários e
 
 `POST https://suap.ifrn.edu.br/json/comum/user/`
 
-_Usado em https://suap.ifrn.edu.br/centralservicos/listar_chamados_suporte/_
+Usado em:
 
-_Usado em https://suap.ifrn.edu.br/admin/edu/solicitacaousuario/?tab=tab_pendentes_
+- https://suap.ifrn.edu.br/centralservicos/listar_chamados_suporte/
+- https://suap.ifrn.edu.br/admin/edu/solicitacaousuario/?tab=tab_pendentes
+- https://suap.ifrn.edu.br/admin/demandas/demanda/ 
 
 > Este autocomplete também é usado nas telas de visualização de chamado para adicionar interessados. Porém nesta tela os os dados do chamado estão inclusos no data.control, o que dá problema quando se tenta pesquisar usando o mesmo data-control em um chamado diferente.
 
