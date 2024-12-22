@@ -8,6 +8,8 @@ _Usado em https://suap.ifrn.edu.br/centralservicos/listar_chamados_suporte/_
 
 _Usado em https://suap.ifrn.edu.br/admin/edu/solicitacaousuario/?tab=tab_pendentes_
 
+> Este autocomplete também é usado nas telas de visualização de chamado para adicionar interessados. Porém nesta tela os os dados do chamado estão inclusos no data.control, o que dá problema quando se tenta pesquisar usando o mesmo data-control em um chamado diferente.
+
 ## Body
 
 ```js
